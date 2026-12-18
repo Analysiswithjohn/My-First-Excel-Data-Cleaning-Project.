@@ -39,7 +39,7 @@ These issues can affect reporting accuracy and business decisions.
 
 ### Before Cleaning
 
-![Before Cleaning](Screenshot 2026-12-17 091955.png)
+![Before Data Cleaning](Screenshot%202026-12-17%20091955.png)
 
 ### After Cleaning
 

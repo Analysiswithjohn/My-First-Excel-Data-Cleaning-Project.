@@ -1,6 +1,6 @@
-Excel Data Cleaning and Business Impact Analysis
+# Excel Data Cleaning and Business Impact Analysis
 
-Project Overview
+##Project Overview
 
 In this project, I worked with a raw dataset using Microsoft Excel to identify and fix data-quality issues. My goal was to turn the unorganised data into a cleaner, more consistent dataset that could be used for meaningful analysis and business decision-making.
 
@@ -10,7 +10,7 @@ Working with raw business data can be challenging because datasets often contain
 
 If these issues are not addressed, they can affect the accuracy of business reports and lead to misleading conclusions.
 
-What I Did
+## What I Did
 
 I started by examining the dataset to understand its structure and identify areas that needed attention.
 
@@ -33,7 +33,7 @@ For example, duplicate sales records can lead to inflated revenue reports, while
 
 By addressing these issues, businesses can improve reporting accuracy, maintain more reliable records, reduce avoidable data-entry errors and make better-informed decisions.
 
-Recommendations
+## Recommendations
 
 Based on the data-quality issues addressed in this project, I would recommend that businesses:
 

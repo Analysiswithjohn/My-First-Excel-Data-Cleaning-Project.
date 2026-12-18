@@ -43,8 +43,7 @@ These issues can affect reporting accuracy and business decisions.
 
 ### After Cleaning
 
-![After Cleaning](Screenshots/After_Cleaning.png)
-
+![After Cleaning](Screenshot%202026-12-17%20102528.png)
 ## Business Impact
 
 Clean data helps businesses:

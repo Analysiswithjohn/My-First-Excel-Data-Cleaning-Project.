@@ -67,4 +67,4 @@ This project strengthened my understanding that data cleaning goes beyond making
 
 **Tools Used:** Microsoft Excel.
 
-**Author** OLADAYO IJAOLA 
+**Author:** OLADAYO IJAOLA 
